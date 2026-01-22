@@ -3,12 +3,12 @@ networkx==2.5
 parameterized==0.7.4
 plotly==4.10.0
 pytest==6.0.2
-scikit-learn==0.23.2
+scikit-learn==1.5.0
 scipy>=1.5.2
 seaborn==0.11.0
 tabulate==0.8.7
 xarray==0.16.0
-wheel==0.36.2
+wheel==0.46.2
 pandas==1.1.5
 fn==0.4.3
 funcy==1.16
@@ -18,4 +18,4 @@ numpy==1.22.0
 pytz==2021.1
 six>=1.11.0
 cadCAD==0.4.28
-tqdm==4.64.0
+tqdm==4.66.3
